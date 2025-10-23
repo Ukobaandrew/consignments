@@ -1,0 +1,41 @@
+/consignment-system/
+│
+├── /assets/
+│   ├── /css/ (stylesheets)
+│   ├── /js/ (JavaScript files)
+│   ├── /images/ (logos, icons)
+│   └── /uploads/ (documents, receipts)
+│
+├── /includes/
+│   ├── header.php
+│   ├── footer.php
+│   ├── sidebar.php
+│   ├── db-config.php
+│   ├── functions.php
+│   └── auth.php
+│
+├── /admin/ (Admin pages)
+│   ├── index.php (dashboard)
+│   ├── /shipments/
+│   ├── /users/
+│   ├── /reports/
+│   └── /settings/
+│
+├── /customer/ (Customer dashboard)
+│   ├── dashboard.php
+│   ├── shipments.php
+│   ├── profile.php
+│   └── support.php
+│
+├── /api/ (API endpoints)
+│   ├── tracking.php
+│   ├── quotes.php
+│   └── payment-callback.php
+│
+└── Root pages (Front-end)
+    ├── index.php
+    ├── track-shipment.php
+    ├── book-now.php
+    ├── login.php
+    ├── register.php
+    └── contact.php
